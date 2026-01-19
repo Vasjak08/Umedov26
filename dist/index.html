@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>Home Page</title>
+		<style>
+			@import url(https://fonts.googleapis.com/css?family=Montserrat:300,regular,500,600,700,800,900,300italic,italic,500italic,600italic,700italic,800italic,900italic);*{padding:0;margin:0;border:0}*,::after,::before{box-sizing:border-box}::after,::before{display:inline-block}body,html{height:100%}body{line-height:1;scrollbar-gutter:stable;-ms-text-size-adjust:100%;-moz-text-size-adjust:100%;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}button{font-family:inherit;font-size:inherit;line-height:inherit;color:inherit;background-color:transparent}a{display:inline-block;color:inherit;text-decoration:none}ul li{list-style:none}img{max-width:100%;height:auto;vertical-align:middle}h1,h2,h3,h4{font-weight:inherit;font-size:inherit}@font-face{font-family:iconfont;font-display:swap;src:url("assets/fonts/iconfont.woff2?c9371406aefd6fe757d9273a608ff8c8") format("woff2")}[class*="--icon-"]::before{font-family:iconfont}[class*="--icon-slider-arrow1.svg"]::before{content:"\f102"}[class*="--icon-slider-arrow"]::before{content:"\f103"}body{min-width:320px;color:#000;font-family:Montserrat;font-size:16px;background-color:rgba(238,238,238,.904)}.wrapper{min-height:100%;display:flex;flex-direction:column;overflow:clip}.wrapper>main{flex:1 1 auto}.wrapper>*{min-width:0}[class*=__container]{max-width:1480px;margin:0 auto;padding-left:15px;padding-right:15px}.blocktitle{display:grid;justify-items:center;text-align:center}.blocktitle__container{display:grid}.blocktitle__title{color:#275885;font-weight:700;text-transform:uppercase;letter-spacing:3.4px;line-height:1.05;position:relative}.blocktitle__title::after{content:"";position:unset;margin:10px;width:125px;height:3px;background:#5596d1}@media (max-width:839.98px){.blocktitle__title::after{content:"";display:flex;justify-self:center;width:50%;top:25px;bottom:0;height:4px;background:linear-gradient(45deg,#5596d1 0,70%,#073968 100%)}.blocktitle__title::before{display:none}}.blocktitle__title::before{content:"";position:unset;margin:10px;width:125px;height:3px;background:#5596d1}.blocktitle .blocktitle__title--min{color:#275885;font-weight:700;text-transform:uppercase;letter-spacing:3.4px;line-height:1.05;position:relative}.blocktitle .blocktitle__title--min::after{content:"";position:unset;margin:10px;width:125px;height:3px;background:#5596d1}@media (max-width:625.98px){.blocktitle .blocktitle__title--min::after{display:flex;justify-self:center;width:50%;top:25px;bottom:0;height:4px;background:linear-gradient(45deg,#5596d1 0,70%,#073968 100%)}.blocktitle .blocktitle__title--min::before{display:none}}.blocktitle .blocktitle__title--min::before{content:"";position:unset;margin:10px;width:125px;height:3px;background:#5596d1}.blocktitle__text{display:grid;gap:20px;max-width:978px;font-weight:400;line-height:1.45;font-size:20px;justify-self:center;margin-bottom:40px;text-wrap:balance}.pictures-block__container{display:grid;gap:10px;grid-template-columns:repeat(4,1fr)}@media (max-width:29.99875em){.blocktitle__text{font-size:16px}.pictures-block__container{display:flex;flex-wrap:wrap}}.pictures-block__item{width:100%;aspect-ratio:1/1;overflow:hidden;border-radius:5px}.pictures-block__image{width:100%;height:100%;object-fit:cover;display:block}.swiper{overflow:hidden}.swiper-wrapper{width:100%;height:100%;box-sizing:content-box;display:flex;position:relative}:root{--swiper-theme-color:#007aff}:host{position:relative;display:block;margin-left:auto;margin-right:auto;z-index:1}.swiper{margin-left:auto;margin-right:auto;position:relative;overflow:hidden;list-style:none;padding:0;z-index:1;display:block}.swiper-wrapper{position:relative;width:100%;height:100%;z-index:1;display:flex;box-sizing:content-box}.swiper-wrapper{transform:translate3d(0,0,0)}.swiper-slide{flex-shrink:0;width:100%;height:100%;position:relative;display:block}.swiper-button-next,.swiper-button-prev{position:absolute;width:var(--swiper-navigation-size);height:var(--swiper-navigation-size);z-index:10;display:flex;align-items:center;justify-content:center;color:var(--swiper-navigation-color,var(--swiper-theme-color));cursor:auto;pointer-events:none}&.swiper-button-hidden{opacity:0;cursor:auto;pointer-events:none}.swiper-navigation-disabled &{display:none!important}svg{width:100%;height:100%;object-fit:contain;transform-origin:center;fill:currentColor;pointer-events:none}.swiper-button-next{top:var(--swiper-navigation-top-offset,50%);margin-top:calc(0px - (var(--swiper-navigation-size)/ 2))}.swiper-button-prev{left:var(--swiper-navigation-sides-offset,4px);right:auto}@media (min-width:47.99875em){.menu{position:relative;z-index:5}}.menu__list{display:flex;flex-wrap:wrap;gap:4px 20px}@media (max-width:61.99875em){.pictures-block__container{grid-template-columns:repeat(2,1fr)}.menu__body{position:fixed;width:100%;height:100svh;left:100%;top:0;overflow:auto;padding:50px 15px 30px;background-color:#12426e}.menu__body::before{content:"";position:fixed;width:100%;height:70px;left:-100%;top:0;background-color:#275885;z-index:2}.menu__list{flex-direction:column;align-items:flex-end;gap:30px 5px}}.menu__link{line-height:1;font-weight:400;color:#fff;position:relative}.menu__link::after{content:"";width:0;height:2px;background-color:#275885;position:absolute;bottom:0;left:50%}.icon-menu{display:none}@media (max-width:61.99875em){.menu__link{font-size:30px;text-transform:uppercase;letter-spacing:1.5px;font-weight:600}.icon-menu{display:block;position:relative;width:1.875rem;height:1.125rem;z-index:5}.icon-menu span,.icon-menu::after,.icon-menu::before{content:"";right:0;position:absolute;width:100%;height:2px;background-color:#d8d3d3}.icon-menu::before{top:0}.icon-menu::after{bottom:0}.icon-menu span{top:calc(50% - 1px)}}.header{position:fixed;padding-top:60px;top:0;left:0;right:0;z-index:50;display:flex;justify-content:center;color:#fff}@media (max-width:61.99875em){.header{padding-top:5px}}.header__body{display:flex;align-items:center}.header__body{padding:0 20px;row-gap:5px}.header__body{border-radius:4px;border:2px solid #12426e;background:#0f4577;opacity:.8}.header__logo-link{display:flex;justify-content:center;align-items:center}.header__logo{width:50px;position:relative;z-index:50}.header__logo--title{position:relative;z-index:50}@media (max-width:61.99875em){.header__body{padding:5px 20px;opacity:.9}.header__logo--title{margin-left:0}}.header__info{gap:5px 20px;display:flex;position:relative;z-index:5;align-items:center}.header__tel{font-size:20px;position:relative;letter-spacing:1.5px;line-height:3px}.header__tel span{position:relative;z-index:2}.header__tel::after{content:"";position:absolute;top:10px;left:0;background-color:#d8d3d3;height:2px;width:100%}@media (max-width:47.99875em){.header__logo{width:30px}.header__button:not(:last-child){margin-bottom:30px}.header__tel{display:flex;justify-self:flex-end}}.menu-footer__list{display:flex;flex-direction:column;gap:10px}.menu-footer__link{display:flex;flex-direction:column;gap:20px;font-size:20px}@media (max-width:767.98){.menu-footer__link{font-size:16px}}.menu-footer-summary{display:none}@media (max-width:768.98px){.menu-footer-summary{display:flex;row-gap:5px;column-gap:8px;font-size:20px;font-weight:500;margin-bottom:15px}}.bottom-footer__up{background-color:rgba(14,84,146,.8078431373);padding:10px;border-radius:10px;font-size:20px;font-weight:800;border:4px solid #04267f;rotate:-90deg;z-index:100;position:fixed;bottom:40px;right:80px;color:#d8d3d3;opacity:0;visibility:hidden}.button{display:inline-flex;border-radius:10px;border:2px solid #275885;background:#12426e;font-weight:500;line-height:1;color:#fff;padding:10px 26px;letter-spacing:1.5px}@media (max-width:47.99875em){.button{padding:5px 16px;font-size:16px}.button--min{display:flex;justify-self:center}}.button--min{font-size:16px;padding:10px 16px}@media (max-width:29.99875em){.button--min{display:flex;justify-content:center;justify-self:stretch}}.button--width{font-weight:600}.button--width{padding:6px 8px;letter-spacing:1px;background-color:#fff;color:#0c2d86}@media (max-width:61.99875em){.bottom-footer__up{font-size:16px;right:20px;bottom:30px}.button--width{font-size:20px;display:flex;justify-self:flex-end}}.button--noborder{font-size:16px;padding:10px 16px;background-color:rgba(238,238,238,.904);color:rgba(14,84,146,.8078431373)}.button--swip{background-color:#04267f;opacity:.5;border-radius:50%;padding:10px;color:rgba(238,238,238,.904)}.blockhead{text-align:center;display:grid;justify-content:center}.blockhead__container{margin-top:-750px}@media (max-width:1200px){.blockhead__container{margin-top:-500px}}@media (max-width:61.99875em){.blockhead__container{margin-top:-250px}}@media (max-width:510px){.blockhead__container{margin-top:-150px}}.blockhead__title{line-height:1.2;letter-spacing:.2em;color:rgba(255,255,255,.9529411765);font-weight:700;animation:3s ease-in-out home-title}.blockhead__title span{font-style:italic;font-weight:600}.page{background:#eeebae;background:radial-gradient(circle,#eeebae 0,#bfc3c7 100%)}.house__container{max-width:1200px}.house__body{display:grid;grid-template-columns:repeat(2,1fr);gap:42px}.house__img{border:3px solid #275885}.house__img{box-shadow:3px 3px 10px 5px #275885}.house__image{width:100%;object-fit:cover}.house__text{font-size:16px;font-style:normal;font-weight:500;line-height:1.5;text-wrap:balance}@media (max-width:47.99875em){.house__body{grid-template-columns:repeat(1,1fr)}.house__text{text-align:center}}.row__marquee{background:linear-gradient(90deg,#222249 20%,#084b5f 35%,#bbb9c0 90%)}.row__marquee{font-style:italic;letter-spacing:1.2px;color:#fff}.blocktitle__container{gap:0}.blocktitle__reviews{margin-bottom:0}.blocktitle__container{gap:20px}.reviews__body{background-color:#eaeaea;max-width:450px;padding:20px 10px 10px 40px;box-shadow:2px 5px 10px -2px #275885;border-radius:15px}@media (max-width:61.99875em){.reviews__body{max-width:100%}}.swiper-wrapper{height:350px}.reviews-body__item{color:#275885;font-weight:600;margin-bottom:30px;display:flex;gap:20px}.reviews-body__img{flex:0 1 48px;display:flex;width:48px;height:48px}.reviews-body__country{display:flex;justify-items:center;align-self:center;align-items:center;gap:5px;width:30px}.reviews-body__text{font-size:14px;line-height:1.5;word-wrap:break-word;letter-spacing:.7px;margin-bottom:30px}.reviews-body__text p{margin-bottom:20px}
+		</style>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1768854642371"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1768854642371">
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1768854642371" media="print" onload="this.media='all'">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<!-- <include src="@components/layout/menu/menu.html" locals='{"active":"Home"}'></include> -->
+					<div class="header__body">
+						<a href="" class="header__logo-link">
+							<picture>
+								<img class="header__logo" alt="Logo" src="./img/images/logo22.webp">
+							</picture>
+							<h2 class="header__logo--title">У медовому раю</h2>
+						</a>
+						<div class="header__menu menu">
+							<!-- <button type="button" data-fls-menu class="menu__icon icon-menu"><span></span></button> -->
+							<nav class="menu__body">
+								<ul class="menu__list">
+									<li class="menu__item">
+										<a href="#" class="menu__link">Головна</a>
+									</li>
+									<li class="menu__item">
+										<a href="#" class="menu__link">Послуги</a>
+									</li>
+									<li class="menu__item">
+										<a href="#" class="menu__link">Фото</a>
+									</li>
+									<li class="menu__item">
+										<a href="#" class="menu__link">Контакти</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+						<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+						<div class="header__info">
+							<a data-fls-dynamic=".menu__body,767.98" href="#" data-fls-button="" class="header__button button button--width">Забронювати</a>
+							<a data-fls-dynamic=".menu__body,495.98" href="tel:+380444618061" class="header__tel">
+								<span>+380444618061</span>
+							</a>
+						</div>
+						<button type="button" data-fls-menu="" class="icon-menu">
+							<span></span>
+						</button>
+					</div>
+				</div>
+			</header>
+			<main class="page page--index">
+				<section class="page__hero hero">
+					<div class="hero__img">
+						<picture>
+							<source media="(max-width: 600px)" srcset="./img/images/header1-600.webp" type="image/webp">
+							<source media="(max-width: 1200px)" srcset="./img/images/header1-1200.webp" type="image/webp">
+							<img alt="Logo" src="./img/images/header1.webp">
+						</picture>
+						<div data-fls-blockhead="" class="blockhead">
+							<div class="blockhead__container">
+								<h1 class="blockhead__title">
+									Відпочинок
+									<br>
+									<span>У Медовому Раю!!!</span>
+								</h1>
+								<a href="#" data-fls-button="" class="button button">Забронювати</a>
+							</div>
+							<div class="row__marquee" data-fls-marquee="" data-fls-marquee-speed="300">
+								<h3>Новорічна акція!!!</h3>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- ==============  ===================================================== -->
+				<!-- ============== house ===================================================== -->
+				<section class="page__house house">
+					<div class="house__container">
+						<div data-fls-blocktitle="" class="blocktitle">
+							<h2 class="blocktitle__title--min">Котеджі</h2>
+						</div>
+						<div class="house__body">
+							<div class="house__img">
+								<picture>
+									<img class="house__image" alt="Logo" src="./img/images/hause/haus1.webp">
+								</picture>
+								<p class="house__text">Двоповерховий котедж на 6-7 місць.</p>
+								<a href="#" data-fls-button="" class="button button--min">Детальніше</a>
+							</div>
+							<div class="house__img">
+								<picture>
+									<img class="house__image" alt="Logo" src="./img/images/hause/haus2.webp">
+								</picture>
+								<p class="house__text">Двоповерховий котедж на 6-7 місць.</p>
+								<a href="#" data-fls-button="" class="button button--min">Детальніше</a>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- ============== response ===================================================== -->
+				<section class="page__rsponse response">
+					<div data-fls-blocktitle="" class="blocktitle">
+						<div class="blocktitle__container">
+							<h2 class="blocktitle__title">Розташування та опис</h2>
+							<div class="blocktitle__text">
+								<p>
+									Еко-садиба «У Медовому Раю» знаходиться у селі Розтока, 2,5 км від автомобільної дороги Воловець–Міжгір'я, 2 км до найближчого гірськолижного витягу та 5 км до витягу у селі Пилипець (г. Гимба).
+				Під'їзд — асфальтована дорога.
+								</p>
+								<p>
+									На території є 2 котеджі, альтанка, барбекю (мангал, електрична плита, коптильня, кухонне вогнище, шампура, казан, решітка, посуд), гойдалка.
+								</p>
+							</div>
+						</div>
+						<div class="pictures-block">
+							<div class="pictures-block__container">
+								<div class="pictures-block__item">
+									<picture>
+										<img class="pictures-block__image" alt="location" src="./img/images/location/image2.webp">
+									</picture>
+								</div>
+								<div class="pictures-block__item">
+									<picture>
+										<img class="pictures-block__image" alt="location" src="./img/images/location/image3.webp">
+									</picture>
+								</div>
+								<div class="pictures-block__item">
+									<picture>
+										<img class="pictures-block__image" alt="location" src="./img/images/location/image4.webp">
+									</picture>
+								</div>
+								<div class="pictures-block__item">
+									<picture>
+										<img class="pictures-block__image" alt="location" src="./img/images/location/image5.webp">
+									</picture>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- ============== FOOD ===================================================== -->
+				<section class="page__food food">
+					<div data-fls-blocktitle="" class="blocktitle">
+						<div class="blocktitle__container">
+							<h2 class="blocktitle__title">Харчування</h2>
+							<div class="blocktitle__text">
+								<p>
+									Можливе дворазове харчування — за домовленістю.Власні молочні та м'ясні еко-продукти (овечий сир, бринза, козяче молоко та сир, домашні кролятина та птиця, риба з власного ставка, білі гриби, чай з карпатських трав), городина та фрукти (малина, камянка, чорниця, ожина).
+					Мед з власної пасіки та інші продукти бджільництва (мед, пилок, прополіс, маточне молочко, віск) — за додаткову оплату.
+					.
+								</p>
+								<p>Можна самостійно готувати їжу на кухні у двоповерховому котеджі на 2-3 місця.</p>
+								<p>До найближчого кафе — 2,5 км, магазину — 500 м.</p>
+							</div>
+						</div>
+						<div class="pictures-block">
+							<div class="pictures-block__container">
+								<div class="pictures-block__item">
+									<img class="pictures-block__image" src="./img/images/food/image%206.jpg" alt="food">
+								</div>
+								<div class="pictures-block__item">
+									<img class="pictures-block__image" src="./img/images/food/image%207.jpg" alt="food">
+								</div>
+								<div class="pictures-block__item">
+									<img class="pictures-block__image" src="./img/images/food/image%208.jpg" alt="food">
+								</div>
+								<div class="pictures-block__item">
+									<img class="pictures-block__image" src="./img/images/food/image%209.jpg" alt="food">
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- ============== reviews ===================================================== -->
+				<section class="page__reviews reviews">
+					<div data-fls-blocktitle="" class="blocktitle">
+						<div class="blocktitle__container">
+							<h2 class="blocktitle__reviews blocktitle__title">Відгуки</h2>
+						</div>
+					</div>
+					<div class="reviews__container">
+						<div data-fls-slider="" class="reviews__slider swiper">
+							<div class="reviews__wrapper swiper-wrapper">
+								<div class="reviews__slide swiper-slide">
+									<div class="reviews__body body-reviews">
+										<div class="body-reviews reviews-body__item">
+											<img class="reviews-body__img" src="./img/images/response/Ellipse%202.png" alt="location">
+											<div class="reviews-body__avatar">
+												<div class="reviews-body__name">
+													<h4>Renata</h4>
+												</div>
+												<div class="reviews-body__country">
+													<picture>
+														<img class="body-reviews__country" alt="location" src="./img/images/response/ukraine.webp">
+													</picture>
+													<h4>Україна</h4>
+												</div>
+											</div>
+										</div>
+										<div class="reviews-body__text">
+											<p>
+												Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ullam obcaecati maiores consectetur saepe quo quas consequatur corporis, quos ducimus, illo aut debitis facere eaque libero quod explicabo dolor quisquam?
+											</p>
+											<a href="#" data-fls-button="" class="button button--noborder">Докладніше</a>
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide swiper-slide">
+									<div class="reviews__body body-reviews">
+										<div class="body-reviews reviews-body__item">
+											<img class="reviews-body__img" src="./img/images/response/Ellipse%202.png" alt="location">
+											<div class="reviews-body__avatar">
+												<div class="reviews-body__name">
+													<h4>Олена</h4>
+												</div>
+												<div class="reviews-body__country">
+													<picture>
+														<img class="body-reviews__country" alt="location" src="./img/images/response/ukraine.webp">
+													</picture>
+													<h4>Україна</h4>
+												</div>
+											</div>
+										</div>
+										<div class="reviews-body__text">
+											<p>
+												Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ullam obcaecati maiores consectetur saepe quo quas consequatur corporis, quos ducimus, illo aut debitis facere eaque libero quod explicabo dolor quisquam?
+											</p>
+											<a href="#" data-fls-button="" class="button button--noborder">Докладніше</a>
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide swiper-slide">
+									<div class="reviews__body body-reviews">
+										<div class="body-reviews reviews-body__item">
+											<img class="reviews-body__img" src="./img/images/response/Ellipse%202.png" alt="location">
+											<div class="reviews-body__avatar">
+												<div class="reviews-body__name">
+													<h4>Іван</h4>
+												</div>
+												<div class="reviews-body__country">
+													<picture>
+														<img class="body-reviews__country" alt="location" src="./img/images/response/czech.webp">
+													</picture>
+													<h4>Чехія</h4>
+												</div>
+											</div>
+										</div>
+										<div class="reviews-body__text">
+											<p>
+												Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ullam obcaecati maiores consectetur saepe quo quas consequatur corporis, quos ducimus, illo aut debitis facere eaque libero quod explicabo dolor quisquam?
+											</p>
+											<a href="#" data-fls-button="" class="button button--noborder">Докладніше</a>
+										</div>
+									</div>
+								</div>
+								<div class="reviews__slide swiper-slide">
+									<div class="reviews__body body-reviews">
+										<div class="body-reviews reviews-body__item">
+											<img class="reviews-body__img" src="./img/images/response/Ellipse%202.png" alt="location">
+											<div class="reviews-body__avatar">
+												<div class="reviews-body__name">
+													<h4>Oleh</h4>
+												</div>
+												<div class="reviews-body__country">
+													<picture>
+														<img class="body-reviews__country" alt="location" src="./img/images/response/ukraine.webp">
+													</picture>
+													<h4>Україна</h4>
+												</div>
+											</div>
+										</div>
+										<div class="reviews-body__text">
+											<p>
+												Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ullam obcaecati maiores consectetur saepe quo quas consequatur corporis, quos ducimus, illo aut debitis facere eaque libero quod explicabo dolor quisquam?
+											</p>
+											<a href="#" data-fls-button="" class="button button--noborder">Докладніше</a>
+										</div>
+									</div>
+								</div>
+							</div>
+							<button data-fls-button="" class="button--swip swiper-button-next"><!-- <img  src="img/images/response/slider-arrow.svg" alt="swipe" > --></button>
+							<button data-fls-button="" class="button--swip swiper-button-prev"><!-- <img  src="img/images/response/slider-arrow.svg" alt="swipe" > --></button>
+							<div class="reviews__bullets"></div>
+						</div>
+						<!--
+<div class="reviews__slide swiper-slide">
+<div class="reviews__body body-reviews">
+<div class="body-reviews__avatar">
+<img class="body-reviews__img" src="img/images/response/Ellipse 2.png" alt="location">
+<h4 class="body-reviews__name">Oleh</h4>
+<div class="body-reviews__item">
+<img class="body-reviews__country" src="img/images/response/ukraine.png" alt="location" alt="">
+<p>
+Україна
+</p>
+</div>
+</div>
+<div class="body-reviews__text">
+<P>
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ullam obcaecati maiores consectetur saepe quo quas consequatur corporis, quos ducimus, illo aut debitis facere eaque libero quod explicabo dolor quisquam?
+</P>
+<a href="#" data-fls-button class="button button--min">Докладніше</a>
+</div>
+</div>
+</div>
+<div class="reviews__slide swiper-slide">
+<div class="reviews__body body-reviews">
+<div class="body-reviews__avatar">
+<img class="body-reviews__img" src="img/images/response/Ellipse 2.png" alt="location">
+<div class="body-reviews__item">
+<h4 class="body-reviews__name">Oleh</h4>
+<img class="body-reviews__country" src="img/images/response/ukraine.png" alt="location" alt="">
+<p>
+Україна
+</p>
+</div>
+</div>
+<div class="body-reviews__text">
+<P>
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ullam obcaecati maiores consectetur saepe quo quas consequatur corporis, quos ducimus, illo aut debitis facere eaque libero quod explicabo dolor quisquam?
+</P>
+<a href="#" data-fls-button class="button button--min">Докладніше</a>
+</div>
+</div>
+</div>
+<div class="reviews__slide swiper-slide">
+<div class="reviews__body body-reviews">
+<div class="body-reviews__avatar">
+<img class="body-reviews__img" src="img/images/response/Ellipse 2.png" alt="location">
+<div class="body-reviews__item">
+<h4 class="body-reviews__name">Oleh</h4>
+<img class="body-reviews__country" src="img/images/response/ukraine.png" alt="location" alt="">
+<p>
+Україна
+</p>
+</div>
+</div>
+<div class="body-reviews__text">
+<P>
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ullam obcaecati maiores consectetur saepe quo quas consequatur corporis, quos ducimus, illo aut debitis facere eaque libero quod explicabo dolor quisquam?
+</P>
+<a href="#" data-fls-button class="button button--min">Докладніше</a>
+</div>
+</div>
+</div>
+</div>
+-->
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__map">
+						<iframe class="footer__img" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d35436.79018004806!2d23.269199969586648!3d48.689133259050585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1suk!2sua!4v1675457797252!5m2!1suk!2sua" width="600" height="300" style="border:2px dotted rgb(68, 0, 255);" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" alt="map"></iframe>
+					</div>
+					<div class="footer__body scrollHome">
+						<div class="footer__title scrollHome">
+							<picture>
+								<img class="footer__img logo--text" alt="logo" src="./img/images/logo22.webp">
+							</picture>
+							<h4 class="footer__text title-text">
+								<a href="">У Медовому Раю</a>
+							</h4>
+						</div>
+						<div data-fls-spollers="768.98" class="footer__menu menu-footer">
+							<details class="menu-footer__title">
+								<summary>
+									<h4 class="menu-footer-summary">
+										<a href="">У Медовому Раю</a>
+									</h4>
+								</summary>
+								<ul class="menu-footer__list">
+									<li class="menu-footer__item">
+										<a href="" class="menu-footer__link links">Головна</a>
+									</li>
+									<li class="menu-footer__item">
+										<a href="" class="menu-footer__link links">Послуги</a>
+									</li>
+									<li class="menu-footer__item">
+										<a href="" class="menu-footer__link links">Фото</a>
+									</li>
+									<li class="menu-footer__item">
+										<a href="" class="menu-footer__link links">Контакти</a>
+									</li>
+								</ul>
+							</details>
+						</div>
+						<div class="footer__button">
+							<a href="#" data-fls-button="" class="button button--width">Забронювати</a>
+						</div>
+					</div>
+					<!--
+<div class="menu-footer__home">
+<h3> <a href="" id="home"> НАВЕРХ</a></h3>
+<a href="" class="footer__arrow">
+<span></span>
+<span></span>
+</a>
+</div>
+-->
+				</div>
+				<div class="bottom__footer">
+					<div class="bootom-footer__container">
+						<div class="bootom-footer__copy scrollHome">
+							<a href="#">vasjak0818@gmail.com - 2023</a>
+							<ul class="footer__social social">
+								<li class="social__item">
+									<ul>
+										<a href="#" class="social__link--y --icon-3225194_app_facebook_logo_media_popular_icon"></a>
+									</ul>
+									<ul>
+										<a href="#" class="social__link--f --icon-104466_instagram_icon"></a>
+									</ul>
+									<a href="#" class="social__link--y --icon-youtubemusic-svgrepo-com"></a>
+								</li>
+								<!-- <img src="img/src/icons/facebook.svg" alt="Image"> -->
+							</ul>
+						</div>
+						<div>
+							<a href="#" data-fls-scrollto="main" data-fls-button="" class="bottom-footer__up --icon-slider-arrow1.svg"></a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+		<noscript>
+			<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1768854642371">
+		</noscript>
+	</body>
+</html>
